@@ -1,0 +1,838 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="FixMyNutrition™ — A ready-to-drink daily nutrition product for what your meals may miss. 22g protein, 13 vitamins, 10 minerals in every 200ml bottle.">
+  <meta name="keywords" content="nutrition, daily health, protein drink, vitamins, minerals, FixMyNutrition">
+  <title>FixMyNutrition™ — For What Your Meals May Miss</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Favicon placeholder -->
+  <link rel="icon" type="image/png"
+    href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAC0lEQVQI12NgAAIABQABNjN9GQAAAAElFTkSuQmCC">
+</head>
+
+<body>
+
+  <!-- ============================================
+       NAVBAR
+       ============================================ -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#home" class="nav-brand">
+        <img class="nav-logo" src="C:\Users\Pranjal\Downloads\8.png" alt="FixMyNutrition Logo">
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#nutrition">Nutrition</a>
+        <a href="#blog">Blog</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="nav-right">
+        <button class="btn btn-primary nav-cta" onclick="openOrderModal()">Shop Now</button>
+        <div class="nav-cart" onclick="openOrderModal()">
+          🛒
+          <span class="cart-count" id="cartCount">0</span>
+        </div>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============================================
+       HERO SECTION
+       ============================================ -->
+  <section class="hero" id="home">
+    <div class="float-element float-1"></div>
+    <div class="float-element float-2"></div>
+    <div class="float-element float-3"></div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          Now Available in India
+        </div>
+        <h1>
+          Delicious &<br>
+          <span class="highlight">Healthy</span><br>
+          <span class="highlight-yellow">Nutrition!</span>
+        </h1>
+        <p class="hero-description">
+          Your meals feed you — but do they <strong>complete</strong> you? FixMyNutrition™ fills the gap
+          with 22g protein, 13 vitamins & 10 minerals in every sip.
+        </p>
+        <div class="hero-buttons">
+          <button class="btn btn-primary" onclick="openOrderModal()">Start Fixing Your Nutrition</button>
+          <a href="#nutrition" class="btn btn-outline">See What's Inside</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <div class="stat-number">22g</div>
+            <div class="stat-label">Protein</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">13</div>
+            <div class="stat-label">Vitamins</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">10</div>
+            <div class="stat-label">Minerals</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">₹69</div>
+            <div class="stat-label">Only</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-image">
+        <!-- EDITABLE: Replace with your product hero image -->
+        <img src="assets/hero-product.png" alt="FixMyNutrition bottle with fruits and nutrients">
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       PRODUCT CARDS SECTION
+       ============================================ -->
+  <section class="products" id="products">
+    <div class="container">
+      <h2 class="section-title reveal">Our <span>Flavors</span></h2>
+      <p class="section-subtitle reveal">Familiar, safe, and designed for repeat enjoyment. Every sip feels like a
+        treat, works like a solution.</p>
+      <div class="products-grid">
+        <!-- Product Card 1: Chocolate -->
+        <div class="product-card product-card-yellow reveal-left">
+          <div class="product-card-content">
+            <h3>Rich Classic<br>Chocolate</h3>
+            <p>A smooth, rich chocolate experience packed with 22g protein, 13 vitamins, and 10 essential minerals. Your
+              daily nutrition, disguised as a treat.</p>
+            <button class="btn btn-primary" onclick="openOrderModal('chocolate')">Shop Now</button>
+          </div>
+          <div class="product-card-image">
+            <!-- EDITABLE: Replace with chocolate product image -->
+            <img src="assets/chocolate-product.png" alt="Rich Classic Chocolate nutrition drink">
+          </div>
+        </div>
+        <!-- Product Card 2: Coffee -->
+        <div class="product-card product-card-purple reveal-right">
+          <div class="product-card-content">
+            <h3>Cold Brew<br>Mocha</h3>
+            <p>Bold coffee meets complete nutrition. A cold brew mocha that fuels your mornings with protein, fiber, and
+              all the micronutrients you need.</p>
+            <button class="btn btn-secondary" onclick="openOrderModal('coffee')">Shop Now</button>
+          </div>
+          <div class="product-card-image">
+            <!-- EDITABLE: Replace with coffee product image -->
+            <img src="assets/coffee-product.png" alt="Cold Brew Mocha nutrition drink">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       WHY CHOOSE US
+       ============================================ -->
+  <section class="why-choose" id="why-choose">
+    <div class="container">
+      <h2 class="section-title reveal">Why Choose <span>Us?</span></h2>
+      <p class="section-subtitle reveal">We don't sell hype. We deliver science-backed, daily nutrition that fits your
+        life.</p>
+      <div class="why-grid">
+        <div class="why-card reveal">
+          <div class="why-icon why-icon-yellow">💪</div>
+          <h3>High Protein</h3>
+          <p>22g of high-quality protein in every 200ml bottle. Supports muscle, energy, and daily recovery — no gym
+            required.</p>
+        </div>
+        <div class="why-card reveal">
+          <div class="why-icon why-icon-purple">⚖️</div>
+          <h3>Balanced Nutrition</h3>
+          <p>Complete macro + micro nutrition profile. Protein, carbs, healthy fats, fiber, 13 vitamins, and 10 minerals
+            — all in one drink.</p>
+        </div>
+        <div class="why-card reveal">
+          <div class="why-icon why-icon-green">🌿</div>
+          <h3>Gut-Friendly</h3>
+          <p>Prebiotic fiber blend (Inulin/PHGG) supports your digestive health. Designed to reduce bloating, not cause
+            it.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       PROBLEM SECTION
+       ============================================ -->
+  <section class="problem" id="problem">
+    <div class="container">
+      <h2 class="section-title reveal">The <span>Hidden</span> Problem</h2>
+      <p class="section-subtitle reveal">You eat every day. But are you truly nourished?</p>
+      <div class="problem-grid">
+        <div class="problem-left">
+          <div class="problem-item reveal-left">
+            <span class="problem-icon">😴</span>
+            <div>
+              <h4>Low Energy & Fatigue</h4>
+              <p>Even with 3 meals a day, millions face unexplained tiredness. The reason? Missing micronutrients your
+                food doesn't provide.</p>
+            </div>
+          </div>
+          <div class="problem-item reveal-left">
+            <span class="problem-icon">🍔</span>
+            <div>
+              <h4>Poor Food Quality</h4>
+              <p>Processed foods, fast meals, and irregular eating patterns strip your body of essential vitamins and
+                minerals.</p>
+            </div>
+          </div>
+          <div class="problem-item reveal-left">
+            <span class="problem-icon">⏰</span>
+            <div>
+              <h4>Busy Lifestyle</h4>
+              <p>Between work, commute, and life — who has time to plan perfectly balanced meals every single day?</p>
+            </div>
+          </div>
+          <div class="problem-item reveal-left">
+            <span class="problem-icon">🔍</span>
+            <div>
+              <h4>Low Nutrient Awareness</h4>
+              <p>Most people don't know what micronutrients they're missing — until the symptoms show up months later.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="problem-right reveal-right">
+          <div class="problem-insight">
+            <blockquote>
+              "The problem is not eating less. The problem is eating incomplete."
+            </blockquote>
+            <span class="insight-author">— FixMyNutrition™ Core Insight</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       SOLUTION SECTION
+       ============================================ -->
+  <section class="solution" id="solution">
+    <div class="container">
+      <div class="solution-grid">
+        <div class="solution-image reveal-left">
+          <!-- EDITABLE: Replace with product solution image -->
+          <img src="assets/nutrition-ingredients.png" alt="FixMyNutrition ingredients and nutrients">
+        </div>
+        <div class="solution-content reveal-right">
+          <h2>The <span style="color: var(--purple)">Solution</span> Is Simple</h2>
+          <p>
+            <strong>FixMyNutrition™</strong> is a 200ml ready-to-drink nutrition bottle designed to complete what your
+            meals miss.
+            It's not a supplement. It's not a meal replacement. It's your daily nutrition add-on for real life.
+          </p>
+          <p>
+            <strong>"Food is essential — but not always sufficient."</strong><br>
+            We are not replacing food. We are completing it.
+          </p>
+          <div class="solution-features">
+            <div class="solution-feature">
+              <div class="check-icon">✓</div>
+              <span>200ml ready-to-drink bottle</span>
+            </div>
+            <div class="solution-feature">
+              <div class="check-icon">✓</div>
+              <span>No refrigeration required</span>
+            </div>
+            <div class="solution-feature">
+              <div class="check-icon">✓</div>
+              <span>Easy to carry anywhere</span>
+            </div>
+            <div class="solution-feature">
+              <div class="check-icon">✓</div>
+              <span>Affordable daily use (₹69–79)</span>
+            </div>
+            <div class="solution-feature">
+              <div class="check-icon">✓</div>
+              <span>Indian taste preference aligned</span>
+            </div>
+          </div>
+          <button class="btn btn-primary" onclick="openOrderModal()">Start Fixing Your Nutrition</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       NUTRITION BREAKDOWN
+       ============================================ -->
+  <section class="nutrition" id="nutrition">
+    <div class="container">
+      <h2 class="section-title reveal">Nutrition <span>Breakdown</span></h2>
+      <p class="section-subtitle reveal">Every 200ml bottle is precision-crafted with the nutrients your body craves but
+        rarely gets.</p>
+
+      <!-- Macro Cards -->
+      <div class="nutrition-content reveal">
+        <div class="nutrition-card">
+          <div class="macro-value">22</div>
+          <div class="macro-unit">grams</div>
+          <div class="macro-label">Protein</div>
+        </div>
+        <div class="nutrition-card">
+          <div class="macro-value">11-12</div>
+          <div class="macro-unit">grams</div>
+          <div class="macro-label">Carbs</div>
+        </div>
+        <div class="nutrition-card">
+          <div class="macro-value">4.5</div>
+          <div class="macro-unit">grams</div>
+          <div class="macro-label">Fat</div>
+        </div>
+        <div class="nutrition-card">
+          <div class="macro-value">~190</div>
+          <div class="macro-unit">kcal</div>
+          <div class="macro-label">Calories</div>
+        </div>
+      </div>
+
+      <!-- Detail Cards -->
+      <div class="nutrition-details reveal">
+        <div class="nutrition-detail-card">
+          <h3><span class="icon">🟡</span> 13 Vitamins</h3>
+          <div class="nutrient-list">
+            <span class="nutrient-tag">Vitamin A</span>
+            <span class="nutrient-tag">Vitamin C</span>
+            <span class="nutrient-tag">Vitamin D3 (600 IU)</span>
+            <span class="nutrient-tag">Vitamin E</span>
+            <span class="nutrient-tag">Vitamin K2 (MK-7)</span>
+            <span class="nutrient-tag">Vitamin B1</span>
+            <span class="nutrient-tag">Vitamin B2</span>
+            <span class="nutrient-tag">Vitamin B3</span>
+            <span class="nutrient-tag">Vitamin B5</span>
+            <span class="nutrient-tag">Vitamin B6</span>
+            <span class="nutrient-tag">Folate (L-methylfolate)</span>
+            <span class="nutrient-tag">Vitamin B12 (methyl)</span>
+            <span class="nutrient-tag">Biotin</span>
+          </div>
+        </div>
+        <div class="nutrition-detail-card">
+          <h3><span class="icon">🟢</span> 10 Minerals</h3>
+          <div class="nutrient-list">
+            <span class="nutrient-tag">Calcium</span>
+            <span class="nutrient-tag">Magnesium</span>
+            <span class="nutrient-tag">Iron (bisglycinate)</span>
+            <span class="nutrient-tag">Zinc</span>
+            <span class="nutrient-tag">Iodine</span>
+            <span class="nutrient-tag">Selenium</span>
+            <span class="nutrient-tag">Copper</span>
+            <span class="nutrient-tag">Manganese</span>
+            <span class="nutrient-tag">Chromium</span>
+            <span class="nutrient-tag">Potassium</span>
+          </div>
+        </div>
+        <div class="nutrition-detail-card">
+          <h3><span class="icon">🟢</span> Digestive Support</h3>
+          <div class="nutrient-list">
+            <span class="nutrient-tag">Prebiotics (Inulin/PHGG)</span>
+            <span class="nutrient-tag">Fiber Blend (~5g)</span>
+            <span class="nutrient-tag">Bloating Reduction</span>
+            <span class="nutrient-tag">Gut-Friendly Formula</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       BENEFITS SECTION
+       ============================================ -->
+  <section class="benefits" id="benefits">
+    <div class="container">
+      <h2 class="section-title reveal">Real <span>Benefits</span>, Real Life</h2>
+      <p class="section-subtitle reveal">Outcomes you can feel, not just numbers on a label.</p>
+      <div class="benefits-grid">
+        <div class="benefit-card reveal">
+          <div class="benefit-emoji">⚡</div>
+          <h3>Sustained Energy</h3>
+          <p>No more afternoon crashes. Balanced macros provide steady, lasting energy throughout your day.</p>
+        </div>
+        <div class="benefit-card reveal">
+          <div class="benefit-emoji">🛡️</div>
+          <h3>Stronger Immunity</h3>
+          <p>Vitamin C, D3, Zinc, and Selenium work together to support your natural defense system daily.</p>
+        </div>
+        <div class="benefit-card reveal">
+          <div class="benefit-emoji">🧠</div>
+          <h3>Better Focus</h3>
+          <p>B-vitamins, iron, and quality protein support cognitive function and mental clarity when you need it.</p>
+        </div>
+        <div class="benefit-card reveal">
+          <div class="benefit-emoji">💚</div>
+          <h3>Gut Health</h3>
+          <p>Prebiotic fiber feeds your good bacteria, improving digestion and reducing uncomfortable bloating.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       HOW IT FITS DAILY LIFE
+       ============================================ -->
+  <section class="daily-life" id="daily-life">
+    <div class="container">
+      <h2 class="section-title reveal">How It Fits <span>Your Day</span></h2>
+      <p class="section-subtitle reveal">People don't want perfect diets. They want something that fits their life.</p>
+      <div class="daily-grid">
+        <div class="daily-card reveal">
+          <div class="daily-card-header">
+            <div class="daily-card-icon morning">☀️</div>
+            <h3>Morning Rush</h3>
+          </div>
+          <p>Grab a bottle on your way out. No prep, no refrigeration. Complete nutrition in 2 minutes — breakfast
+            upgrade done.</p>
+        </div>
+        <div class="daily-card reveal">
+          <div class="daily-card-header">
+            <div class="daily-card-icon work">💼</div>
+            <h3>Office Hours</h3>
+          </div>
+          <p>Skip the vending machine. Keep one at your desk. When hunger hits between meetings, reach for real
+            nutrition instead.</p>
+        </div>
+        <div class="daily-card reveal">
+          <div class="daily-card-header">
+            <div class="daily-card-icon post">🏃</div>
+            <h3>Post-Workout</h3>
+          </div>
+          <p>22g protein ready to go. Perfect for your gym bag, your travel kit, or your post-run recovery — no shaker
+            needed.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       FLAVORS SECTION
+       ============================================ -->
+  <section class="flavors" id="flavors">
+    <div class="container">
+      <h2 class="section-title reveal">Choose Your <span>Flavor</span></h2>
+      <p class="section-subtitle reveal">Familiar, safe, designed for mass acceptance and repeat enjoyment.</p>
+      <div class="flavors-grid">
+        <div class="flavor-card reveal-left">
+          <!-- EDITABLE: Replace with chocolate flavor image -->
+          <img src="assets/chocolate-product.png" alt="Rich Classic Chocolate">
+          <div class="flavor-overlay">
+            <span class="flavor-badge">🍫 Chocolate-Based</span>
+            <h3>Rich Classic Chocolate</h3>
+            <p>Smooth, familiar, guilt-free. The chocolate experience your body actually needs — with 22g protein and
+              complete nutrition inside.</p>
+          </div>
+        </div>
+        <div class="flavor-card reveal-right">
+          <!-- EDITABLE: Replace with coffee flavor image -->
+          <img src="assets/coffee-product.png" alt="Cold Brew Mocha">
+          <div class="flavor-overlay">
+            <span class="flavor-badge">☕ Coffee-Based</span>
+            <h3>Cold Brew Mocha</h3>
+            <p>Your morning coffee meets complete nutrition. Bold, energizing, and packed with everything your regular
+              coffee can't give you.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       PRICING CTA
+       ============================================ -->
+  <section class="pricing" id="pricing">
+    <div class="container">
+      <h2 class="section-title reveal">Simple, <span>Affordable</span> Pricing</h2>
+      <p class="section-subtitle reveal">Complete daily nutrition shouldn't cost a fortune. We made sure it doesn't.</p>
+      <div class="pricing-card reveal">
+        <div class="price">₹69–79</div>
+        <div class="price-sub">per 200ml bottle</div>
+        <div class="price-label">Your daily nutrition add-on</div>
+        <ul class="pricing-features">
+          <li><span class="check">✓</span> 22g High-Quality Protein</li>
+          <li><span class="check">✓</span> 13 Essential Vitamins</li>
+          <li><span class="check">✓</span> 10 Key Minerals</li>
+          <li><span class="check">✓</span> Prebiotic Fiber Blend</li>
+          <li><span class="check">✓</span> No Refrigeration Required</li>
+          <li><span class="check">✓</span> Smooth, Drinkable Texture</li>
+          <li><span class="check">✓</span> Indian Taste Aligned</li>
+        </ul>
+        <button class="btn btn-secondary" onclick="openOrderModal()"
+          style="width: 100%; justify-content: center; font-size: 1.1rem; padding: 18px;">
+          Start Fixing Your Nutrition →
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       BLOG SECTION
+       ============================================ -->
+  <section class="blog" id="blog">
+    <div class="container">
+      <h2 class="section-title reveal">The Nutrition <span>Blog</span></h2>
+      <p class="section-subtitle reveal">Simple reads that change how you think about your daily diet.</p>
+      <div class="blog-grid">
+        <!-- Blog Post 1 -->
+        <div class="blog-card reveal">
+          <div class="blog-card-image">
+            <img src="assets/nutrition-ingredients.png" alt="Why nutrients matter">
+          </div>
+          <div class="blog-card-content">
+            <span class="blog-tag">Awareness</span>
+            <h3>Why Nutrients Matter More Than Calories</h3>
+            <p>Most people count calories. Few count nutrients. But it's the vitamins, minerals, and micronutrients that
+              determine how you feel, think, and perform. Your body can survive on empty calories — but it can't thrive
+              without the 23+ essential nutrients it needs daily. That's why eating enough isn't the same as eating
+              complete.</p>
+            <a href="#" class="blog-read-more">Read More →</a>
+          </div>
+        </div>
+        <!-- Blog Post 2 -->
+        <div class="blog-card reveal">
+          <div class="blog-card-image">
+            <img src="assets/hero-product.png" alt="What happens when you miss nutrients">
+          </div>
+          <div class="blog-card-content">
+            <span class="blog-tag">Health</span>
+            <h3>What Happens When You Miss Nutrients Daily</h3>
+            <p>Fatigue. Brain fog. Weak immunity. Slow recovery. These aren't random — they're symptoms of nutrient
+              deficiency. When your body doesn't get enough iron, B12, Vitamin D, or zinc regularly, the effects
+              compound silently. By the time you notice, months of deficiency have already taken their toll.</p>
+            <a href="#" class="blog-read-more">Read More →</a>
+          </div>
+        </div>
+        <!-- Blog Post 3 -->
+        <div class="blog-card reveal">
+          <div class="blog-card-image">
+            <img src="assets/coffee-product.png" alt="How FixMyNutrition helps">
+          </div>
+          <div class="blog-card-content">
+            <span class="blog-tag">Solution</span>
+            <h3>How FixMyNutrition™ Bridges the Gap</h3>
+            <p>Think of it as nutritional insurance. You eat your meals. You live your life. And one 200ml bottle a day
+              ensures that whatever your food missed — the protein, the vitamins, the minerals — your body still gets.
+              No diet changes required. No pills. Just one drink, and you're covered.</p>
+            <a href="#" class="blog-read-more">Read More →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       CUSTOMER REVIEWS
+       ============================================ -->
+  <section class="reviews" id="reviews">
+    <div class="container">
+      <h2 class="section-title">Customer <span>Reviews</span></h2>
+      <div class="reviews-content">
+        <div class="review-image reveal-left">
+          <!-- EDITABLE: Replace with brand ambassador / customer image -->
+          <img src="assets/customer-review.png" alt="Happy FixMyNutrition customer">
+        </div>
+        <div class="review-cards">
+          <div class="review-card reveal-right">
+            <div class="review-stars">⭐⭐⭐⭐⭐</div>
+            <blockquote>"I've been drinking this for 3 weeks now. The chocolate flavor is amazing — I genuinely look
+              forward to it. The energy difference is noticeable. No more 3 PM crashes!"</blockquote>
+            <div class="review-author">
+              <div class="review-avatar">RS</div>
+              <div>
+                <div class="review-author-name">Rahul S.</div>
+                <div class="review-author-title">Software Developer, Bangalore</div>
+              </div>
+            </div>
+          </div>
+          <div class="review-card reveal-right">
+            <div class="review-stars">⭐⭐⭐⭐⭐</div>
+            <blockquote>"As a working mom, I barely have time for myself. This bottle fits in my bag, needs no fridge,
+              and actually tastes great. Finally, nutrition that fits my chaos."</blockquote>
+            <div class="review-author">
+              <div class="review-avatar">PM</div>
+              <div>
+                <div class="review-author-name">Priya M.</div>
+                <div class="review-author-title">Marketing Manager, Mumbai</div>
+              </div>
+            </div>
+          </div>
+          <div class="review-card reveal-right">
+            <div class="review-stars">⭐⭐⭐⭐⭐</div>
+            <blockquote>"Cold Brew Mocha is my go-to post-gym drink. 22g protein, no mixing, no hassle. The taste
+              surprised me — it's genuinely good."</blockquote>
+            <div class="review-author">
+              <div class="review-avatar">AK</div>
+              <div>
+                <div class="review-author-name">Arjun K.</div>
+                <div class="review-author-title">Fitness Enthusiast, Delhi</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       TRUST SECTION
+       ============================================ -->
+  <section class="trust" id="trust">
+    <div class="container">
+      <h2 class="section-title reveal">Built on <span>Trust</span></h2>
+      <p class="section-subtitle reveal">We explain. We don't sell. Here's exactly what we are — and what we're not.</p>
+      <div class="trust-grid">
+        <div class="trust-what-we-are-not reveal-left">
+          <h3>❌ What We Are NOT</h3>
+          <div class="not-list">
+            <div class="not-item">
+              <span class="x-icon">✕</span>
+              <span>Not a medicine or pharmaceutical product</span>
+            </div>
+            <div class="not-item">
+              <span class="x-icon">✕</span>
+              <span>Not a weight-loss product</span>
+            </div>
+            <div class="not-item">
+              <span class="x-icon">✕</span>
+              <span>Not a bodybuilding drink</span>
+            </div>
+            <div class="not-item">
+              <span class="x-icon">✕</span>
+              <span>Not a meal replacement</span>
+            </div>
+            <div class="not-item">
+              <span class="x-icon">✕</span>
+              <span>Not a supplement brand</span>
+            </div>
+            <div class="not-item">
+              <span class="x-icon">✕</span>
+              <span>Not a gym protein drink</span>
+            </div>
+          </div>
+        </div>
+        <div class="trust-values reveal-right">
+          <h3>✅ What We ARE</h3>
+          <div class="values-list">
+            <div class="value-item">
+              <span class="check-icon">✓</span>
+              <span>A daily nutrition add-on for real life</span>
+            </div>
+            <div class="value-item">
+              <span class="check-icon">✓</span>
+              <span>Calm, trustworthy, practical</span>
+            </div>
+            <div class="value-item">
+              <span class="check-icon">✓</span>
+              <span>Science-backed but simple</span>
+            </div>
+            <div class="value-item">
+              <span class="check-icon">✓</span>
+              <span>Add to food, not replace it</span>
+            </div>
+            <div class="value-item">
+              <span class="check-icon">✓</span>
+              <span>Built for everyday people, not niche users</span>
+            </div>
+            <div class="value-item">
+              <span class="check-icon">✓</span>
+              <span>Simple, consistent, reliable</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       CONTACT SECTION
+       ============================================ -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <h2 class="section-title reveal">Get In <span>Touch</span></h2>
+      <p class="section-subtitle reveal">Have questions? Want to know more? We'd love to hear from you.</p>
+      <div class="contact-content">
+        <div class="contact-info reveal-left">
+          <h2>Let's <span style="color: var(--purple)">Connect</span></h2>
+          <p>Whether you're curious about ingredients, need help with an order, or just want to say hi — our team is
+            here for you. We explain, we don't sell.</p>
+          <div class="contact-email">
+            <span class="email-icon">📧</span>
+            <!-- EDITABLE: Update email address here -->
+            <a href="mailto:customercare.fixmynutrition.in@gmail.com">customercare.fixmynutrition.in@gmail.com</a>
+          </div>
+          <div class="contact-email">
+            <span class="email-icon">📍</span>
+            <span style="font-weight: 500;">India — Delivering nationwide</span>
+          </div>
+          <div class="contact-email">
+            <span class="email-icon">🕐</span>
+            <span style="font-weight: 500;">Mon–Sat, 9 AM – 7 PM IST</span>
+          </div>
+        </div>
+        <div class="contact-form reveal-right">
+          <form id="contactForm" onsubmit="handleContactSubmit(event)">
+            <div class="form-group">
+              <label for="contactName">Your Name</label>
+              <input type="text" id="contactName" name="name" placeholder="Enter your name" required>
+            </div>
+            <div class="form-group">
+              <label for="contactEmail">Email Address</label>
+              <input type="email" id="contactEmail" name="email" placeholder="Enter your email" required>
+            </div>
+            <div class="form-group">
+              <label for="contactPhone">Phone Number</label>
+              <input type="tel" id="contactPhone" name="phone" placeholder="Enter your phone number" required>
+            </div>
+            <div class="form-group">
+              <label for="contactMessage">Message (Optional)</label>
+              <textarea id="contactMessage" name="message" placeholder="How can we help you?"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">
+              Send Message
+            </button>
+            <div class="form-success" id="contactSuccess">
+              ✅ Thank you! Your message has been sent successfully. We'll be in touch soon.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <img class="footer-logo-img" src="C:\Users\Pranjal\Downloads\8.png" alt="FixMyNutrition Logo">
+          </div>
+          <p class="tagline">"for what your meals may miss"</p>
+          <p style="color: rgba(255,255,255,0.5); font-size: 0.9rem; line-height: 1.7;">
+            A ready-to-drink daily nutrition product designed to support people who eat regularly but still miss
+            essential nutrients.
+          </p>
+          <div class="footer-social" style="margin-top: 20px;">
+            <a href="#" class="social-link" aria-label="Instagram">📸</a>
+            <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+            <a href="#" class="social-link" aria-label="LinkedIn">💼</a>
+            <a href="#" class="social-link" aria-label="YouTube">🎬</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <a href="#home">Home</a>
+          <a href="#products">Products</a>
+          <a href="#nutrition">Nutrition</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#blog">Blog</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="#why-choose">Why Choose Us</a>
+          <a href="#trust">Trust & Values</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <a href="mailto:customercare.fixmynutrition.in@gmail.com">Email Us</a>
+          <a href="#">FAQ</a>
+          <a href="#">Shipping Info</a>
+          <a href="#">Returns</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 FixMyNutrition™. All rights reserved.</span>
+        <span>Made with 💜 in India</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================
+       ORDER MODAL
+       ============================================ -->
+  <div class="modal-overlay" id="orderModal">
+    <div class="modal">
+      <button class="modal-close" onclick="closeOrderModal()">✕</button>
+      <h2>Place Your <span style="color: var(--purple)">Order</span></h2>
+      <p class="modal-subtitle">Choose your flavor and quantity. We'll handle the rest.</p>
+
+      <h4 style="font-size: 0.9rem; margin-bottom: 12px; color: var(--gray-700);">Select Flavor</h4>
+      <div class="order-product-select">
+        <div class="order-option selected" data-flavor="chocolate" onclick="selectFlavor(this, 'chocolate')">
+          <div style="font-size: 1.5rem; margin-bottom: 4px;">🍫</div>
+          <div class="flavor-name">Rich Classic Chocolate</div>
+          <div class="flavor-price">₹69</div>
+        </div>
+        <div class="order-option" data-flavor="coffee" onclick="selectFlavor(this, 'coffee')">
+          <div style="font-size: 1.5rem; margin-bottom: 4px;">☕</div>
+          <div class="flavor-name">Cold Brew Mocha</div>
+          <div class="flavor-price">₹79</div>
+        </div>
+      </div>
+
+      <div class="quantity-selector">
+        <label>Quantity:</label>
+        <div class="qty-controls">
+          <button class="qty-btn" onclick="changeQty(-1)">−</button>
+          <span class="qty-value" id="qtyValue">1</span>
+          <button class="qty-btn" onclick="changeQty(1)">+</button>
+        </div>
+      </div>
+
+      <div class="order-total" id="orderTotal">Total: ₹69</div>
+
+      <form id="orderForm" onsubmit="handleOrderSubmit(event)">
+        <div class="form-group">
+          <label for="orderName">Full Name</label>
+          <input type="text" id="orderName" name="name" placeholder="Enter your full name" required>
+        </div>
+        <div class="form-group">
+          <label for="orderEmail">Email</label>
+          <input type="email" id="orderEmail" name="email" placeholder="Enter your email" required>
+        </div>
+        <div class="form-group">
+          <label for="orderPhone">Phone Number</label>
+          <input type="tel" id="orderPhone" name="phone" placeholder="Enter your phone number" required>
+        </div>
+        <div class="form-group">
+          <label for="orderAddress">Delivery Address</label>
+          <textarea id="orderAddress" name="address" placeholder="Enter your delivery address" required
+            style="height: 80px;"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center; font-size: 1.05rem;">
+          Place Order →
+        </button>
+        <div class="form-success" id="orderSuccess">
+          ✅ Order placed successfully! We'll send you a confirmation email shortly.
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Scroll to Top Button -->
+  <button class="scroll-top" id="scrollTop" onclick="scrollToTop()" aria-label="Scroll to top">↑</button>
+
+  <!-- Lenis Smooth Scrolling -->
+  <script src="https://unpkg.com/lenis@1.1.9/dist/lenis.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
